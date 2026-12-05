@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Campus Map and Programme Pages | Victoria University</title>
+  <meta name="description" content="Campus map and quick links to free AI training, programmes and HESFS loans for new Victoria University students.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bitter:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="orientation.css">
+</head>
+<body id="top">
+
+  <header class="site-header">
+    <img src="vu-logo.png" alt="Victoria University, Kampala, Uganda logo" width="140" height="60">
+    <h1>Campus Map and Programme Pages</h1>
+    <p class="tagline">Find the campus and open key pages without leaving this screen.</p>
+  </header>
+
+  <nav class="site-nav" aria-label="Main pages">
+    <ul>
+      <li><a href="orientation.html">Orientation Hub</a></li>
+      <li><a href="campus.html" aria-current="page">Campus and Links</a></li>
+    </ul>
+  </nav>
+
+  <main>
+
+    <section id="pages">
+      <h2>Open a page inside this page</h2>
+      <p>Choose a link. The page opens in the window below, so you stay on this hub.</p>
+
+      <ul class="link-list">
+        <li><a href="https://vu.ac.ug/news-blog/free-ai-lectures-at-victoria-university-1741607531790" target="content-frame">Free AI Training</a></li>
+        <li><a href="https://vu.ac.ug/programmes/under-graduate" target="content-frame">Programmes</a></li>
+        <li><a href="https://www.education.go.ug/higher-education-students-financing-scheme/" target="content-frame">HESFS Loans</a></li>
+      </ul>
+
+      <iframe
+        class="frame"
+        name="content-frame"
+        title="Selected Victoria University page"
+        width="100%"
+        height="480"
+        sandbox="allow-scripts allow-same-origin allow-popups"
+        referrerpolicy="no-referrer"
+        loading="lazy"
+        srcdoc="<p style='font-family:sans-serif;padding:1rem'>Choose Free AI Training, Programmes or HESFS Loans above to open it here.</p>">
+      </iframe>
+
+      <p class="fallback">If a page stays blank, that website does not allow itself to be shown inside another page. Open it in a new tab instead:
+        <a href="https://vu.ac.ug/news-blog/free-ai-lectures-at-victoria-university-1741607531790" target="_blank" rel="noopener">Free AI Training</a>,
+        <a href="https://vu.ac.ug/programmes/under-graduate" target="_blank" rel="noopener">Programmes</a>,
+        <a href="https://www.education.go.ug/higher-education-students-financing-scheme/" target="_blank" rel="noopener">HESFS Loans</a>.
+      </p>
+      <a class="back-to-top" href="#top">Back to Top</a>
+    </section>
+
+    <section id="map">
+      <h2>Campus map</h2>
+      <p>Victoria University is at Victoria Towers, Plot 1&ndash;13 Jinja Road, Kampala. Use the map to plan your first trip to campus.</p>
+
+      <iframe
+        class="frame"
+        title="Google Map showing Victoria University Kampala at Victoria Towers, 1-13 Jinja Road, Kampala"
+        width="100%"
+        height="400"
+        style="border: 3px solid #1f4e9c;"
+        src="https://www.google.com/maps?q=Victoria+University+Kampala,+Victoria+Towers,+1-13+Jinja+Road,+Kampala&amp;output=embed"
+        sandbox="allow-scripts allow-same-origin allow-popups"
+        referrerpolicy="no-referrer"
+        loading="lazy"
+        allowfullscreen>
+      </iframe>
+
+      <p class="fallback"><a href="https://www.google.com/maps/search/?api=1&amp;query=Victoria+University+Kampala,+Victoria+Towers,+1-13+Jinja+Road,+Kampala" target="_blank" rel="noopener">Open the map in Google Maps</a> for directions.</p>
+      <a class="back-to-top" href="#top">Back to Top</a>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>Prototype built for a web design coursework task. It is not an official Victoria University website.</p>
+    <p><a href="orientation.html">Back to the Orientation Hub</a> &middot; <a href="https://vu.ac.ug" target="_blank" rel="noopener">Official site: vu.ac.ug</a></p>
+    <p>&copy; 2026 Orientation and Student Support Hub prototype.</p>
+  </footer>
+
+</body>
+</html>
